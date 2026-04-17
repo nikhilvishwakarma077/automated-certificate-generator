@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# environment variables (VERY IMPORTANT)
+.env
+
+# generated certificates (dynamic files)
+certificates/
+
+# logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# build files (if any future)
+dist/
+build/
+
+# optional (if you don’t want to push images)
+images/
