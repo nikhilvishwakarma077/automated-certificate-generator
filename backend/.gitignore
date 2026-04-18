@@ -22,5 +22,3 @@ Thumbs.db
 dist/
 build/
 
-# optional (if you don’t want to push images)
-images/
