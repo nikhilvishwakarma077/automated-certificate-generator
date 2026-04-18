@@ -717,3 +717,19 @@ video {
   --tw-text-opacity: 1;
   color: rgb(75 85 99 / var(--tw-text-opacity));
 }
+
+.font-title {
+  font-family: "Crimson Pro", serif;
+}
+
+.font-body {
+  font-family: "Open Sans", sans-serif;
+}
+
+.font-name {
+  font-family: "EB Garamond", serif;
+}
+
+.font-signature {
+  font-family: "Open Sans", sans-serif;
+}
