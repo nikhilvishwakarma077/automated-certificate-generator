@@ -27,7 +27,7 @@ export const generateCertificate = async (req, res) => {
     `;
 
 
-    const imagePath = path.resolve("images/savishkar.png");
+    const imagePath = path.join(process.cwd(), "images", "savishkar.png");
     const imageBase64 = fs.readFileSync(imagePath, "base64");
     const imageSrc = `data:image/png;base64,${imageBase64}`;
 
